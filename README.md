@@ -3,7 +3,7 @@
 A sleek, fully functional, and responsive web-based calculator built using **HTML5**, **CSS3**, and **Vanilla JavaScript**. This project demonstrates clean UI design and logical handling of mathematical operations.
 
 ## 🚀 Live Demo
-[Aapka Live Link Yahan Dalien - e.g., GitHub Pages Link]
+[https://faiz237.github.io/Web-Calculator/]
 
 ## ✨ Features
 * [cite_start]**Arithmetic Operations:** Supports Addition, Subtraction, Multiplication, and Division[cite: 16, 45].
