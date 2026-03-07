@@ -23,10 +23,7 @@ The calculator uses a string-based approach to evaluate mathematical expressions
 - **Percentage Handling:** Implemented a custom `.replace(/%/g, '/100*')` logic to ensure accurate percentage results.
 - **Error Handling:** Features like 'AC' (All Clear) and 'DEL' (Delete last character) for a seamless user experience.
 
-## 📸 Preview
-| Desktop View | Mobile Responsive View |
-| :---: | :---: |
-| ![Desktop Screen](https://via.placeholder.com/400x300?text=Desktop+Preview) | ![Mobile Screen](https://via.placeholder.com/200x400?text=Mobile+Preview) |
+(https://via.placeholder.com/200x400?text=Mobile+Preview) |
 
 ## 📂 Installation & Usage
 1. Clone the repository:
